@@ -1,0 +1,13 @@
+Jenkins Remoting Configuration
+
+Node Name: agent-1
+Remote Root Directory: /home/jenkins-agent
+Labels: remote linux
+Launch Method: Launch agent via Java Web Start
+Usage: Use this node as much as possible
+
+Java Installation Command:
+sudo apt install openjdk-11-jdk -y
+
+Agent Launch Command:
+java -jar agent.jar -jnlpUrl http://<JENKINS_MASTER_IP>:8080/computer/agent-1/slave-agent.jnlp -secret <SECRET_KEY>
